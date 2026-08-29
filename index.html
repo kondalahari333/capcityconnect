@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Capacity Connect | Digital Skills Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="brand" href="#">
+    <span class="brand-icon">C+</span>
+    <span class="brand-text"><b>CAPACITY</b><b>CONNECT</b></span>
+  </a>
+  <div class="courses-wrap">
+  <button class="courses" id="coursesBtn" aria-expanded="false">All Courses <span>⌄</span></button>
+  <div class="course-dropdown" id="courseDropdown">
+    <div class="dropdown-title">All Courses</div>
+    <a href="#courses" data-course="Web Development">💻 <span>Web Development</span><b>★ 4.8</b></a>
+    <a href="#courses" data-course="Full Stack Development">🛠️ <span>Full Stack Development</span><b>★ 4.7</b></a>
+    <a href="#courses" data-course="Cloud & Digital Skills">☁️ <span>Cloud & Digital Skills</span><b>★ 4.6</b></a>
+    <a href="#courses" data-course="Data & Problem Solving">🧠 <span>Data & Problem Solving</span><b>★ 4.8</b></a>
+    <a href="#courses" data-course="Cybersecurity">🔐 <span>Cybersecurity</span><b>★ 4.7</b></a>
+    <a href="#courses" data-course="Communication Skills">💬 <span>Communication Skills</span><b>★ 4.9</b></a>
+  </div>
+</div>
+  <nav>
+    <a href="#paths">Learning Paths</a>
+    <a href="#skills">Skill Builder</a>
+    <a href="#roles">Assessments</a>
+    <a href="#traineeDashboard" id="dashboardNav">Dashboard</a>
+  </nav>
+  <button class="login" id="loginBtn">Login / Register</button>
+</header>
+
+<main>
+
+<!-- MAIN HERO: 12 slides, auto-swipes every 30 seconds -->
+<section class="hero-wrap">
+  <div class="hero-carousel" id="heroCarousel">
+
+    <article class="hero-slide active">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=85" alt="Students learning technology">
+      <div class="hero-content">
+        <div class="eyebrow">BUILD SKILLS • GROW • ACHIEVE</div>
+        <h1>Skills ka future<br>ab tumhare haath<br>mein.</h1>
+        <div class="purple-pill">CAPACITY CONNECT</div>
+      </div>
+      <div class="hero-copy">
+        <p>✓ Personalized Learning Paths</p>
+        <p>✓ Skill-Gap Analysis & Recommendations</p>
+        <p>✓ Assessments, Certifications & Progress Tracking</p>
+      </div>
+      <div class="visual-card">
+        <span>🎯 Skill Gap</span><strong>LEARN<br><em>GROW</em></strong><small>📈 Progress</small>
+      </div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=85" alt="Students collaborating">
+      <div class="hero-content"><div class="eyebrow">COLLABORATE • CONNECT</div><h1>Learn<br>together.<br>Grow together.</h1><div class="purple-pill">FIND YOUR COMMUNITY</div></div>
+      <div class="hero-copy"><p>✓ Connect with like-minded learners</p><p>✓ Build teams for projects</p><p>✓ Share knowledge and skills</p></div>
+      <div class="visual-card"><span>👥 Community</span><strong>CONNECT<br><em>CREATE</em></strong><small>🤝 Teamwork</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1600&q=85" alt="Student working on laptop">
+      <div class="hero-content"><div class="eyebrow">DIGITAL SKILLS</div><h1>Build skills<br>that matter<br>for tomorrow.</h1><div class="purple-pill">START LEARNING</div></div>
+      <div class="hero-copy"><p>✓ Web & App Development</p><p>✓ Programming & Problem Solving</p><p>✓ Industry-ready digital skills</p></div>
+      <div class="visual-card"><span>💻 Skill Builder</span><strong>BUILD<br><em>SKILLS</em></strong><small>🚀 Growth</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1600&q=85" alt="Team discussion">
+      <div class="hero-content"><div class="eyebrow">PROJECT BASED LEARNING</div><h1>Turn ideas<br>into real<br>projects.</h1><div class="purple-pill">EXPLORE PROJECTS</div></div>
+      <div class="hero-copy"><p>✓ Practice with real-world tasks</p><p>✓ Collaborate on projects</p><p>✓ Showcase your achievements</p></div>
+      <div class="visual-card"><span>💡 Ideas</span><strong>BUILD<br><em>IMPACT</em></strong><small>📁 Projects</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1600&q=85" alt="Business team">
+      <div class="hero-content"><div class="eyebrow">LEADERSHIP</div><h1>Grow your<br>confidence.<br>Lead the way.</h1><div class="purple-pill">DEVELOP SKILLS</div></div>
+      <div class="hero-copy"><p>✓ Leadership development</p><p>✓ Communication & decision making</p><p>✓ Team management skills</p></div>
+      <div class="visual-card"><span>⭐ Leadership</span><strong>LEAD<br><em>GROW</em></strong><small>📊 Progress</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1600&q=85" alt="Creative work">
+      <div class="hero-content"><div class="eyebrow">CREATIVITY • INNOVATION</div><h1>Create.<br>Experiment.<br>Innovate.</h1><div class="purple-pill">SHOWCASE YOUR SKILLS</div></div>
+      <div class="hero-copy"><p>✓ Creative problem solving</p><p>✓ Design & innovation skills</p><p>✓ Showcase your unique strengths</p></div>
+      <div class="visual-card"><span>💡 Creativity</span><strong>THINK<br><em>NEW</em></strong><small>✨ Ideas</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1600&q=85" alt="People working together">
+      <div class="hero-content"><div class="eyebrow">COMMUNICATION</div><h1>Your voice.<br>Your ideas.<br>Your impact.</h1><div class="purple-pill">BUILD CONFIDENCE</div></div>
+      <div class="hero-copy"><p>✓ Communication practice</p><p>✓ Presentation & teamwork</p><p>✓ Build professional confidence</p></div>
+      <div class="visual-card"><span>💬 Communication</span><strong>SPEAK<br><em>SHARE</em></strong><small>🎤 Confidence</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=85" alt="Technology network">
+      <div class="hero-content"><div class="eyebrow">FUTURE TECHNOLOGY</div><h1>Think beyond<br>today.<br>Explore tomorrow.</h1><div class="purple-pill">EXPLORE FUTURE SKILLS</div></div>
+      <div class="hero-copy"><p>✓ Cloud & digital technologies</p><p>✓ Emerging technology awareness</p><p>✓ Prepare for future careers</p></div>
+      <div class="visual-card"><span>🌐 Technology</span><strong>FUTURE<br><em>READY</em></strong><small>📈 Skills</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1600&q=85" alt="Project team">
+      <div class="hero-content"><div class="eyebrow">PORTFOLIO • ACHIEVEMENTS</div><h1>Show what<br>you can<br>do.</h1><div class="purple-pill">BUILD YOUR PORTFOLIO</div></div>
+      <div class="hero-copy"><p>✓ Add projects and achievements</p><p>✓ Track your skill growth</p><p>✓ Create a strong learner profile</p></div>
+      <div class="visual-card"><span>🏆 Achievement</span><strong>SHOW<br><em>YOUR WORK</em></strong><small>📌 Portfolio</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=85" alt="Professional team">
+      <div class="hero-content"><div class="eyebrow">NETWORKING</div><h1>Meet people<br>who help you<br>grow.</h1><div class="purple-pill">JOIN THE NETWORK</div></div>
+      <div class="hero-copy"><p>✓ Peer-to-peer learning</p><p>✓ Mentor connections</p><p>✓ Discover new communities</p></div>
+      <div class="visual-card"><span>🤝 Network</span><strong>MEET<br><em>GROW</em></strong><small>🌟 Connections</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=85" alt="Team planning">
+      <div class="hero-content"><div class="eyebrow">OPPORTUNITIES</div><h1>Find your<br>next big<br>opportunity.</h1><div class="purple-pill">EXPLORE OPPORTUNITIES</div></div>
+      <div class="hero-copy"><p>✓ Competitions & events</p><p>✓ Internship-ready skills</p><p>✓ Opportunities matched to interests</p></div>
+      <div class="visual-card"><span>🚀 Opportunity</span><strong>DISCOVER<br><em>GROW</em></strong><small>🎯 Goals</small></div>
+    </article>
+
+    <article class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=85" alt="Students celebrating">
+      <div class="hero-content"><div class="eyebrow">YOUR JOURNEY STARTS HERE</div><h1>Discover.<br>Connect.<br>Create impact.</h1><div class="purple-pill">GET STARTED</div></div>
+      <div class="hero-copy"><p>✓ Discover your strengths</p><p>✓ Connect with your community</p><p>✓ Build skills for the future</p></div>
+      <div class="visual-card"><span>🎉 Success</span><strong>YOUR<br><em>FUTURE</em></strong><small>🌟 Begins here</small></div>
+    </article>
+
+    <button class="arrow prev" id="prev" aria-label="Previous">‹</button>
+    <button class="arrow next" id="next" aria-label="Next">›</button>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section class="smart">
+  <div>
+    <h2>India's <span>Smart &<br>Connected</span><br>Learning Platform</h2>
+    <p>One platform where learners discover skills, close skill gaps and grow with confidence.</p>
+  </div>
+  <div class="smart-art">
+    <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+    <div class="person">●<br>●</div>
+    <div class="label">What is Capacity Connect?</div>
+  </div>
+</section>
+
+<section class="paths" id="courses">
+  <div class="section-head"><h2>Explore <span>Learning Paths</span></h2><button id="viewCoursesBtn">View All Courses →</button></div>
+  <div class="cards">
+    <div class="course-card"><div class="emoji">💻</div><h3>Web Development</h3><p>Master HTML, CSS, JavaScript and modern web development.</p><div class="bar"><i style="width:72%"></i></div><small>72% learning progress</small><div class="rating">★★★★★ <span>4.8/5</span></div><button>Start Learning →</button></div>
+    <div class="course-card"><div class="emoji">🛠️</div><h3>Full Stack Development</h3><p>Learn frontend, backend, APIs, databases and complete web applications.</p><div class="bar"><i style="width:62%"></i></div><small>62% learning progress</small><div class="rating">★★★★★ <span>4.7/5</span></div><button>Start Learning →</button></div>
+    <div class="course-card"><div class="emoji">☁️</div><h3>Cloud & Digital Skills</h3><p>Build practical cloud knowledge and essential digital workplace skills.</p><div class="bar"><i style="width:40%"></i></div><small>40% learning progress</small><div class="rating">★★★★★ <span>4.6/5</span></div><button>Start Learning →</button></div>
+    <div class="course-card"><div class="emoji">🧠</div><h3>Data & Problem Solving</h3><p>Strengthen analytical thinking, data skills and structured problem solving.</p><div class="bar"><i style="width:55%"></i></div><small>55% learning progress</small><div class="rating">★★★★★ <span>4.8/5</span></div><button>Start Learning →</button></div>
+    <div class="course-card"><div class="emoji">🔐</div><h3>Cybersecurity</h3><p>Learn security fundamentals, safe practices and cyber awareness.</p><div class="bar"><i style="width:35%"></i></div><small>35% learning progress</small><div class="rating">★★★★★ <span>4.7/5</span></div><button>Start Learning →</button></div>
+    <div class="course-card"><div class="emoji">💬</div><h3>Communication Skills</h3><p>Improve communication, presentation, teamwork and confidence.</p><div class="bar"><i style="width:68%"></i></div><small>68% learning progress</small><div class="rating">★★★★★ <span>4.9/5</span></div><button>Start Learning →</button></div>
+  </div>
+</section>
+
+<section class="roles" id="roles">
+  <div class="role-kicker">ONE PLATFORM • THREE ROLES</div>
+  <h2>Designed for <span>Everyone</span></h2>
+  <div class="role-grid">
+    <div class="role-card"><b>Trainee</b><strong>01</strong><p>Enroll in courses, access materials, attempt assessments, track progress and collect certificates.</p><button>Explore Trainee →</button></div>
+    <div class="role-card"><b>Trainer</b><strong>02</strong><p>Create questionnaires, upload lectures and materials, and monitor trainee participation.</p><button>Explore Trainer →</button></div>
+    <div class="role-card"><b>Admin</b><strong>03</strong><p>Approve users, manage roles and monitor courses, enrollments, assessments and certifications.</p><button>Explore Admin →</button></div>
+  </div>
+</section>
+
+</main>
+
+<!-- TRAINEE DASHBOARD VIEW -->
+<section class="trainee-dashboard" id="traineeDashboard" hidden>
+  <div class="dash-top">
+    <div class="dash-actions"><button class="back-home" id="backHome">← Back to Home</button><button class="switch-user" id="switchUser">Switch User</button></div>
+    <div class="dash-user"><span class="avatar" id="dashAvatar">L</span><div><b id="dashName">Trainee</b><small>Trainee</small></div></div>
+  </div>
+
+  <div class="dash-welcome">
+    <div><span class="eyebrow">TRAINEE DASHBOARD</span><h1>Welcome, <span id="welcomeName">Trainee</span> 👋</h1><p>Track your learning, close your skill gaps and build your future-ready profile.</p></div>
+    <div class="completion"><div><b>85%</b><span>Profile Completion</span></div><div class="completion-ring"><span id="completionRingText">85%</span></div></div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><span>📚</span><b>4</b><small>Courses Enrolled</small></div>
+    <div class="stat-card"><span>✅</span><b>2</b><small>Courses Completed</small></div>
+    <div class="stat-card"><span>📝</span><b>6</b><small>Assessments Attempted</small></div>
+    <div class="stat-card"><span>🏆</span><b>2</b><small>Certificates Earned</small></div>
+    <div class="stat-card"><span>📈</span><b>78%</b><small>Average Score</small></div>
+  </div>
+
+  <div class="dash-grid two">
+    <section class="dash-panel"><div class="panel-head"><h2>👤 Profile</h2><button>Edit Profile</button></div><div class="profile-list">
+<p><b>Name</b><span id="profileName">—</span></p>
+<p><b>Email</b><span id="profileEmail">—</span></p>
+<p><b>Phone</b><span id="profilePhone">—</span></p>
+<p><b>Location</b><span id="profileLocation">—</span></p>
+<p><b>Qualification</b><span id="profileQualification">—</span></p>
+<p><b>College / Branch</b><span id="profileCollege">—</span></p>
+<p><b>Skills</b><span id="profileSkills">—</span></p>
+<p><b>Experience</b><span id="profileExperience">—</span></p>
+<p><b>Interests</b><span id="profileInterests">—</span></p>
+<p><b>Career Goal</b><span id="profileCareer">—</span></p>
+</div></section>
+    <section class="dash-panel"><div class="panel-head"><h2>📈 Profile Progress</h2><span class="score" id="profileCompletionText">85%</span></div><div class="big-progress"><i style="width:85%"></i></div><div class="progress-items"><span>Basic details <b>✓</b></span><span>Skills <b>✓</b></span><span>Interests <b>✓</b></span><span>Experience <b>60%</b></span></div><button class="primary-btn">Complete Profile →</button></section>
+  </div>
+
+  <section class="dash-panel" id="myCourses"><div class="panel-head"><h2>📚 My Courses</h2><button>View All Courses →</button></div><div class="course-row">
+    <div class="dash-course"><span>💻</span><h3>Web Development</h3><p>HTML, CSS & JavaScript</p><div class="big-progress"><i style="width:72%"></i></div><small>72% complete</small><button>Continue Learning →</button></div>
+    <div class="dash-course"><span>☕</span><h3>Java Programming</h3><p>OOP, Collections & DSA</p><div class="big-progress"><i style="width:48%"></i></div><small>48% complete</small><button>Continue Learning →</button></div>
+    <div class="dash-course"><span>🧠</span><h3>Data & Problem Solving</h3><p>Logic, algorithms & analytical skills</p><div class="big-progress"><i style="width:55%"></i></div><small>55% complete</small><button>Continue Learning →</button></div>
+  </div><div class="mini-links"><span>✅ Completed Courses: 2</span><span>⭐ Recommended Courses: 3</span></div></section>
+
+  <section class="dash-panel skill-panel"><div class="panel-head"><div><span class="star-label">⭐ PROJECT DIFFERENTIATOR</span><h2>🧠 Competency / Skill Mapping</h2></div><button>View Skill Map →</button></div><p class="muted">Understand your current competency, identify skill gaps and know what to improve next.</p><div class="skill-table"><div class="skill-head"><span>Skill</span><span>Current Level</span><span>Required</span><span>Gap</span></div><div><b>Java</b><span class="level good">Intermediate</span><span>Advanced</span><span>Medium</span></div><div><b>SQL</b><span class="level warn">Beginner</span><span>Intermediate</span><span>High</span></div><div><b>React</b><span class="level warn">Beginner</span><span>Intermediate</span><span>High</span></div><div><b>Communication</b><span class="level good">Intermediate</span><span>Advanced</span><span>Medium</span></div></div><div class="suggestion"><b>💡 Suggested next skill:</b> SQL Fundamentals Course <button>Learn Now →</button></div></section>
+
+  <section class="dash-panel learning-path"><div class="panel-head"><div><h2>🎯 Personalized Learning Path</h2><p class="muted">Skill gap based recommendations automatically guide your next step.</p></div><span class="path-badge">AI Recommended</span></div><div class="flow"><div><b>1</b><strong>Skill Gap</strong><small>SQL Beginner</small></div><i>→</i><div><b>2</b><strong>Recommended Course</strong><small>SQL Fundamentals</small></div><i>→</i><div><b>3</b><strong>Learning</strong><small>Videos + PDFs</small></div><i>→</i><div><b>4</b><strong>Assessment</strong><small>MCQs</small></div><i>→</i><div><b>5</b><strong>Certification</strong><small>Earn certificate</small></div></div></section>
+
+  <div class="dash-grid two">
+    <section class="dash-panel"><div class="panel-head"><h2>📝 Assessments / MCQs</h2><button>View All</button></div><div class="assessment"><div><b>SQL Fundamentals MCQ</b><small>20 Questions • 15 min</small></div><span class="deadline">Due Aug 30</span><button>Attempt →</button></div><div class="assessment"><div><b>Java OOP Assessment</b><small>25 Questions • 20 min</small></div><span class="done">Completed</span><button>View Score</button></div><div class="assessment"><div><b>Web Development Quiz</b><small>15 Questions • 10 min</small></div><span class="deadline">Due Sep 02</span><button>Attempt →</button></div></section>
+    <section class="dash-panel"><div class="panel-head"><h2>📊 Recent Performance</h2><span class="score">78% Avg.</span></div><div class="bars"><div><span>Java</span><i style="height:82%"></i><b>82%</b></div><div><span>Web</span><i style="height:76%"></i><b>76%</b></div><div><span>DSA</span><i style="height:88%"></i><b>88%</b></div><div><span>SQL</span><i style="height:55%"></i><b>55%</b></div><div><span>Comm.</span><i style="height:69%"></i><b>69%</b></div></div></section>
+  </div>
+
+  <div class="dash-grid two">
+    <section class="dash-panel"><div class="panel-head"><h2>🏆 Certificates</h2><button>View All</button></div><div class="certificate"><span>🏅</span><div><b>Java Programming</b><small>Completed • Aug 2026</small></div><button>View</button></div><div class="certificate"><span>🏅</span><div><b>Web Development Basics</b><small>Completed • Jul 2026</small></div><button>View</button></div></section>
+    <section class="dash-panel"><div class="panel-head"><h2>📖 Learning Resources</h2><button>Browse</button></div><div class="resource-grid"><span>🎥 Recorded Lectures</span><span>📊 PPTs</span><span>📄 PDFs</span><span>🎬 Videos</span><span>📚 Study Materials</span><span>🧪 Practice Sets</span></div></section>
+  </div>
+
+  <div class="dash-grid two">
+    <section class="dash-panel"><div class="panel-head"><h2>💬 Feedback</h2><button>Give Feedback</button></div><p class="feedback-text">How was your recent learning experience?</p><div class="stars">★★★★★</div><div class="feedback-row"><span>Course feedback</span><b>Excellent</b></div><div class="feedback-row"><span>Trainer feedback</span><b>Very Good</b></div></section>
+    <section class="dash-panel"><div class="panel-head"><h2>🔔 Announcements</h2><button>View All</button></div><div class="announcement"><span>📢</span><div><b>New SQL course available</b><small>Skill-gap recommendation • Today</small></div></div><div class="announcement"><span>⏰</span><div><b>Assessment deadline approaching</b><small>SQL Fundamentals • Aug 30</small></div></div><div class="announcement"><span>🏆</span><div><b>Certificate achievement unlocked</b><small>Java Programming • Aug 24</small></div></div></section>
+  </div>
+
+  <section class="journey"><span>🔥 STRONGEST SIH FLOW</span><h2>Trainee Profile → Competency Mapping → Skill Gap Analysis → Personalized Course Recommendation → Learning Resources → MCQ Assessment → Certification → Progress Tracking</h2></section>
+</section>
+
+<footer id="dashboard">
+  <h3>C+ CAPACITY CONNECT</h3>
+  <p>Digital Capacity Building & Learning Management Portal</p>
+  <p>© 2026 Capacity Connect. Learn • Build • Grow.</p>
+</footer>
+
+<a class="float-btn" href="tel:+910000000000">☎</a>
+
+<!-- LOGIN / REGISTER ROLE MODAL -->
+<div class="modal-backdrop" id="loginModal" aria-hidden="true">
+  <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <div class="modal-logo">C<span>+</span></div>
+    <h2 id="loginTitle">Welcome to Capacity Connect</h2>
+    <p>Choose your role to continue</p>
+    <button class="role-login" data-role="Trainee">Trainee</button>
+    <button class="role-login" data-role="Trainer">Trainer</button>
+    <button class="role-login" data-role="Admin">Admin</button>
+  </div>
+</div>
+
+
+<!-- POLISHED TRAINER ONBOARDING -->
+<div class="profile-backdrop" id="trainerModal" aria-hidden="true">
+  <div class="profile-modal trainer-modal" role="dialog" aria-modal="true" aria-labelledby="trainerTitle">
+    <button class="profile-close" id="trainerClose" aria-label="Close">×</button>
+    <div class="profile-head">
+      <div class="profile-logo">C<span>+</span></div>
+      <div><div class="eyebrow">TRAINER ONBOARDING</div><h2 id="trainerTitle">Create your trainer profile</h2><p>Set up your professional profile to manage courses, assessments and trainee performance.</p></div>
+    </div>
+    <div class="stepper trainer-stepper">
+      <div class="step active" data-tstep="1"><b>1</b><span>Personal</span></div><i></i>
+      <div class="step" data-tstep="2"><b>2</b><span>Professional</span></div><i></i>
+      <div class="step" data-tstep="3"><b>3</b><span>Expertise</span></div><i></i>
+      <div class="step" data-tstep="4"><b>4</b><span>Experience</span></div><i></i>
+      <div class="step" data-tstep="5"><b>5</b><span>Teaching</span></div>
+    </div>
+    <form id="trainerProfileForm" novalidate>
+      <section class="form-step active" data-trainer-step="1">
+        <div class="form-title"><span>👤</span><div><h3>Personal Details</h3><p>Basic information about the trainer</p></div></div>
+        <div class="field-grid">
+          <label>Full Name *<input name="fullName" required placeholder="Enter your full name"></label>
+          <label>Email *<input type="email" name="email" required placeholder="trainer@example.com"></label>
+          <label>Phone Number *<input type="tel" name="phone" required placeholder="10-digit phone number"></label>
+          <label>Date of Birth<input type="date" name="dob"></label>
+          <label class="wide">Location<input name="location" placeholder="City, State"></label>
+        </div>
+      </section>
+      <section class="form-step" data-trainer-step="2">
+        <div class="form-title"><span>🎓</span><div><h3>Professional Details</h3><p>Your academic and professional background</p></div></div>
+        <div class="field-grid">
+          <label>Highest Qualification *<input name="qualification" required placeholder="M.Tech / MCA / MBA / Ph.D..." ></label>
+          <label>Institution / Organization *<input name="organization" required placeholder="College / Company / Institute"></label>
+          <label>Department / Domain<input name="department" placeholder="CSE / Data Science / Management..."></label>
+          <label>Years of Experience<input name="yearsExperience" placeholder="e.g. 5 years"></label>
+          <label class="wide">Professional Role<input name="role" placeholder="Senior Developer / Faculty / Industry Expert..."></label>
+        </div>
+      </section>
+      <section class="form-step" data-trainer-step="3">
+        <div class="form-title"><span>🧠</span><div><h3>Expertise & Competencies</h3><p>Tell us what you can teach and assess</p></div></div>
+        <div class="field-grid">
+          <label>Technical Expertise *<textarea name="technicalExpertise" required placeholder="Java, Python, SQL, Cloud, AI..." ></textarea></label>
+          <label>Soft Skills<textarea name="softSkills" placeholder="Leadership, communication, mentoring..."></textarea></label>
+          <label>Programming / Tools<input name="programmingTools" placeholder="Java, Python, Git, AWS..." ></label>
+          <label>Expertise Level<select name="expertiseLevel"><option>Intermediate</option><option>Advanced</option><option>Expert</option></select></label>
+          <label class="wide">Subjects / Areas You Teach<input name="teachingAreas" placeholder="Web Development, DSA, DBMS, AI..." ></label>
+        </div>
+      </section>
+      <section class="form-step" data-trainer-step="4">
+        <div class="form-title"><span>💼</span><div><h3>Experience & Achievements</h3><p>Build trust with your trainees</p></div></div>
+        <div class="field-grid">
+          <label>Teaching / Training Experience<textarea name="trainingExperience" placeholder="Institutions, batches, mentoring experience..."></textarea></label>
+          <label>Industry / Work Experience<textarea name="workExperience" placeholder="Companies, roles, responsibilities..."></textarea></label>
+          <label>Projects / Research<textarea name="projects" placeholder="Projects, research or notable work..."></textarea></label>
+          <label>Certifications<textarea name="certifications" placeholder="Professional certifications..."></textarea></label>
+        </div>
+      </section>
+      <section class="form-step" data-trainer-step="5">
+        <div class="form-title"><span>📚</span><div><h3>Teaching Preferences</h3><p>Configure how you train and support learners</p></div></div>
+        <div class="field-grid">
+          <label>Courses You Plan to Teach<input name="courses" placeholder="Java, Full Stack, SQL, AI..." ></label>
+          <label>Preferred Teaching Mode<select name="teachingMode"><option>Hybrid</option><option>Live Classes</option><option>Self-paced</option></select></label>
+          <label>Preferred Learner Level<select name="learnerLevel"><option>Beginner</option><option>Intermediate</option><option>Advanced</option><option>All Levels</option></select></label>
+          <label>Assessment Style<input name="assessmentStyle" placeholder="MCQs, coding tasks, projects..." ></label>
+          <label class="wide">Trainer Goal<input name="trainerGoal" placeholder="e.g. Build job-ready developers through practical learning"></label>
+        </div>
+        <div class="privacy-note">🔒 Your trainer profile is stored separately in this browser demo. Different trainers can have different dashboards.</div>
+      </section>
+      <div class="form-actions">
+        <button type="button" class="secondary-btn" id="trainerBack">← Back</button>
+        <div class="step-count" id="trainerStepCount">Step 1 of 5</div>
+        <button type="button" class="primary-btn" id="trainerNext">Continue →</button>
+        <button type="submit" class="primary-btn" id="trainerSubmit" hidden>Create Trainer Dashboard →</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- TRAINER DASHBOARD -->
+<section class="trainer-dashboard" id="trainerDashboard" hidden>
+  <div class="dash-top"><div class="dash-actions"><button class="back-home" id="trainerBackHome">← Back to Home</button><button class="switch-user" id="switchTrainer">Switch Trainer</button></div><div class="dash-user"><span class="avatar" id="trainerAvatar">T</span><div><b id="trainerDashName">Trainer</b><small>Trainer</small></div></div></div>
+  <div class="dash-welcome trainer-welcome"><div><span class="eyebrow">TRAINER DASHBOARD</span><h1>Welcome, <span id="trainerWelcomeName">Trainer</span> 👋</h1><p>Manage courses, assessments and trainee performance from one professional workspace.</p></div><div class="trainer-badge">🎓 Trainer Workspace</div></div>
+  <div class="stat-grid trainer-stats">
+    <div class="stat-card"><span>📚</span><b>8</b><small>Total Courses</small></div><div class="stat-card"><span>👥</span><b>126</b><small>Total Trainees</small></div><div class="stat-card"><span>📝</span><b>5</b><small>Active Assessments</small></div><div class="stat-card"><span>📈</span><b>82%</b><small>Average Performance</small></div><div class="stat-card"><span>⏳</span><b>12</b><small>Pending Evaluations</small></div>
+  </div>
+  <div class="dash-grid two">
+    <section class="dash-panel"><div class="panel-head"><h2>👤 Trainer Profile</h2><button id="editTrainer">Edit Profile</button></div><div class="profile-list"><p><b>Name</b><span id="trainerProfileName">—</span></p><p><b>Email</b><span id="trainerProfileEmail">—</span></p><p><b>Phone</b><span id="trainerProfilePhone">—</span></p><p><b>Qualification</b><span id="trainerProfileQualification">—</span></p><p><b>Organization</b><span id="trainerProfileOrg">—</span></p><p><b>Role</b><span id="trainerProfileRole">—</span></p><p><b>Expertise</b><span id="trainerProfileExpertise">—</span></p><p><b>Experience</b><span id="trainerProfileExperience">—</span></p></div></section>
+    <section class="dash-panel"><div class="panel-head"><h2>⚡ Recent Activities</h2><span class="score">Live</span></div><div class="announcement"><span>📚</span><div><b>Web Development course updated</b><small>Learning materials updated • Today</small></div></div><div class="announcement"><span>📝</span><div><b>New assessment published</b><small>Java OOP • 20 questions</small></div></div><div class="announcement"><span>👥</span><div><b>8 trainees completed a course</b><small>Full Stack Development • This week</small></div></div></section>
+  </div>
+  <section class="dash-panel trainer-section"><div class="panel-head"><div><span class="star-label">📚 COURSE MANAGEMENT</span><h2>Courses</h2><p class="muted">Create, update and manage your training courses and enrolled trainees.</p></div><button class="primary-btn">+ Create New Course</button></div><div class="trainer-cards"><div class="trainer-card"><span>💻</span><h3>Full Stack Development</h3><p>Frontend, backend, APIs and databases.</p><div class="trainer-meta"><b>42 trainees</b><span>78% completion</span></div><button>Edit Course →</button></div><div class="trainer-card"><span>☕</span><h3>Java Programming</h3><p>OOP, Collections, DSA and practical coding.</p><div class="trainer-meta"><b>36 trainees</b><span>86% completion</span></div><button>Edit Course →</button></div><div class="trainer-card"><span>🗄️</span><h3>SQL & DBMS</h3><p>SQL fundamentals, queries and database design.</p><div class="trainer-meta"><b>28 trainees</b><span>69% completion</span></div><button>Edit Course →</button></div></div></section>
+  <div class="dash-grid two">
+    <section class="dash-panel trainer-section"><div class="panel-head"><h2>📖 Learning Materials</h2><button>+ Add Material</button></div><div class="resource-grid"><span>🎥 Recorded Lectures</span><span>📊 Presentations</span><span>📄 PDF Notes</span><span>📚 Study Materials</span><span>🔗 External Resources</span><span>🧪 Practice Sets</span></div></section>
+    <section class="dash-panel trainer-section"><div class="panel-head"><h2>📝 Assessment Management</h2><button>+ Create Assessment</button></div><div class="assessment"><div><b>Java OOP Assessment</b><small>25 MCQs • 20 min • Published</small></div><span class="done">Active</span><button>Manage</button></div><div class="assessment"><div><b>SQL Fundamentals MCQ</b><small>20 MCQs • 15 min • Deadline Aug 30</small></div><span class="deadline">Due Soon</span><button>Manage</button></div><div class="assessment"><div><b>Web Development Quiz</b><small>15 MCQs • 10 min • Draft</small></div><span class="done">Draft</span><button>Edit</button></div></section>
+  </div>
+  <section class="dash-panel trainer-section"><div class="panel-head"><div><h2>👥 Trainee Monitoring</h2><p class="muted">Monitor individual course progress, assessment participation and improvement areas.</p></div><button>View All Trainees →</button></div><div class="trainer-table"><div class="trainer-table-head"><span>Trainee</span><span>Course Progress</span><span>Assessment</span><span>Performance</span><span>Status</span></div><div><b>Arjun Kumar</b><span>86%</span><span>8 / 10</span><span>91%</span><span class="good-pill">On Track</span></div><div><b>Meena Rao</b><span>72%</span><span>7 / 10</span><span>82%</span><span class="good-pill">On Track</span></div><div><b>Rahul Singh</b><span>48%</span><span>4 / 10</span><span>61%</span><span class="warn-pill">Needs Support</span></div><div><b>Priya Sharma</b><span>65%</span><span>6 / 10</span><span>74%</span><span class="good-pill">Improving</span></div></div></section>
+  <div class="dash-grid two">
+    <section class="dash-panel trainer-section"><div class="panel-head"><h2>📊 Performance Analytics</h2><span class="score">82% Avg.</span></div><div class="bars"><div><span>Java</span><i style="height:88%"></i><b>88%</b></div><div><span>Web</span><i style="height:81%"></i><b>81%</b></div><div><span>SQL</span><i style="height:67%"></i><b>67%</b></div><div><span>DSA</span><i style="height:76%"></i><b>76%</b></div><div><span>Comm.</span><i style="height:85%"></i><b>85%</b></div></div><div class="mini-links"><span>📈 Completion Rate: 78%</span><span>⚠️ Weak Area: SQL</span></div></section>
+    <section class="dash-panel trainer-section"><div class="panel-head"><h2>📣 Announcements</h2><button>+ New Announcement</button></div><div class="announcement"><span>📢</span><div><b>New course announcement</b><small>Full Stack Advanced • Today</small></div></div><div class="announcement"><span>⏰</span><div><b>Assessment deadline reminder</b><small>SQL Fundamentals • Aug 30</small></div></div><div class="announcement"><span>📚</span><div><b>New learning material uploaded</b><small>Java Collections PPT • Yesterday</small></div></div></section>
+  </div>
+  <section class="dash-panel trainer-section"><div class="panel-head"><h2>💬 Trainee Feedback</h2><button>View All Feedback</button></div><div class="feedback-row"><span>Course Feedback</span><b>★★★★★ 4.8 / 5</b></div><div class="feedback-row"><span>Learning Materials</span><b>★★★★★ 4.6 / 5</b></div><div class="feedback-row"><span>Training Experience</span><b>★★★★★ 4.7 / 5</b></div><div class="feedback-row"><span>Suggestions</span><b>More practical projects & quizzes</b></div></section>
+  <section class="journey trainer-journey"><span>🔥 TRAINER WORKFLOW</span><h2>Login → Create Course → Learning Materials → Create Assessment → Publish → Monitor Trainees → Analyze Performance → Identify Skill Gaps → Provide Guidance</h2></section>
+</section>
+
+<!-- POLISHED TRAINEE PROFILE ONBOARDING -->
+<div class="profile-backdrop" id="profileModal" aria-hidden="true">
+  <div class="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+    <button class="profile-close" id="profileClose" aria-label="Close">×</button>
+
+    <div class="profile-head">
+      <div class="profile-logo">C<span>+</span></div>
+      <div>
+        <div class="eyebrow">TRAINEE ONBOARDING</div>
+        <h2 id="profileTitle">Create your learner profile</h2>
+        <p>Tell us about yourself so Capacity Connect can personalize your dashboard.</p>
+      </div>
+    </div>
+
+    <div class="stepper">
+      <div class="step active" data-step="1"><b>1</b><span>Personal</span></div>
+      <i></i><div class="step" data-step="2"><b>2</b><span>Education</span></div>
+      <i></i><div class="step" data-step="3"><b>3</b><span>Skills</span></div>
+      <i></i><div class="step" data-step="4"><b>4</b><span>Experience</span></div>
+      <i></i><div class="step" data-step="5"><b>5</b><span>Preferences</span></div>
+    </div>
+
+    <form id="traineeProfileForm" novalidate>
+      <section class="form-step active" data-form-step="1">
+        <div class="form-title"><span>👤</span><div><h3>Personal Details</h3><p>Basic information about you</p></div></div>
+        <div class="field-grid">
+          <label>Full Name *<input name="fullName" required placeholder="Enter your full name"></label>
+          <label>Email *<input type="email" name="email" required placeholder="you@example.com"></label>
+          <label>Phone Number *<input type="tel" name="phone" required placeholder="10-digit phone number"></label>
+          <label>Date of Birth<input type="date" name="dob"></label>
+          <label class="wide">Location<input name="location" placeholder="City, State"></label>
+        </div>
+      </section>
+
+      <section class="form-step" data-form-step="2">
+        <div class="form-title"><span>🎓</span><div><h3>Educational Details</h3><p>Your academic background</p></div></div>
+        <div class="field-grid">
+          <label>Qualification *<input name="qualification" required placeholder="B.Tech / B.Sc / Diploma..."></label>
+          <label>College / Institution *<input name="college" required placeholder="College or institution name"></label>
+          <label>Branch / Department<input name="branch" placeholder="CSE / ECE / IT..."></label>
+          <label>Year of Study / Graduation<input name="year" placeholder="2nd Year / 2027"></label>
+        </div>
+      </section>
+
+      <section class="form-step" data-form-step="3">
+        <div class="form-title"><span>🧠</span><div><h3>Skills & Competencies</h3><p>Help us identify your strengths and skill gaps</p></div></div>
+        <div class="field-grid">
+          <label>Technical Skills *<textarea name="technicalSkills" required placeholder="Java, SQL, HTML, Cloud..."></textarea></label>
+          <label>Soft Skills<textarea name="softSkills" placeholder="Communication, teamwork, leadership..."></textarea></label>
+          <label>Programming Languages<input name="programming" placeholder="Java, Python, C, JavaScript..."></label>
+          <label>Skill Level<select name="skillLevel"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
+          <label class="wide">Areas of Interest<input name="interests" placeholder="Web Development, AI, Cloud, Data..."></label>
+        </div>
+      </section>
+
+      <section class="form-step" data-form-step="4">
+        <div class="form-title"><span>💼</span><div><h3>Experience</h3><p>Projects and achievements</p></div></div>
+        <div class="field-grid">
+          <label>Internship / Work Experience<textarea name="experience" placeholder="Internship, role, company, duration..."></textarea></label>
+          <label>Projects<textarea name="projects" placeholder="Project names and short descriptions..."></textarea></label>
+          <label class="wide">Certifications<textarea name="certifications" placeholder="Certificates you have earned..."></textarea></label>
+        </div>
+      </section>
+
+      <section class="form-step" data-form-step="5">
+        <div class="form-title"><span>📚</span><div><h3>Learning Preferences</h3><p>Shape your personalized learning path</p></div></div>
+        <div class="field-grid">
+          <label class="wide">Interested Courses<input name="courses" placeholder="Java, Web Development, SQL, AI..."></label>
+          <label>Preferred Learning Mode<select name="learningMode"><option>Self-paced</option><option>Live Classes</option><option>Hybrid</option></select></label>
+          <label>Career Goal<input name="careerGoal" placeholder="e.g. Full Stack Developer"></label>
+        </div>
+        <div class="privacy-note">🔒 Your profile is stored separately for this browser demo, so different trainees can have different dashboards.</div>
+      </section>
+
+      <div class="form-actions">
+        <button type="button" class="secondary-btn" id="formBack">← Back</button>
+        <div class="step-count" id="stepCount">Step 1 of 5</div>
+        <button type="button" class="primary-btn" id="formNext">Continue →</button>
+        <button type="submit" class="primary-btn" id="formSubmit" hidden>Create My Dashboard →</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<!-- ADMIN LOGIN -->
+<div class="profile-backdrop" id="adminLoginModal" aria-hidden="true">
+  <div class="admin-login-card" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <button class="profile-close" id="adminLoginClose" aria-label="Close">×</button>
+    <div class="admin-login-icon">👨‍💼</div>
+    <div class="eyebrow">SECURE ADMIN ACCESS</div>
+    <h2 id="adminLoginTitle">Admin Login</h2>
+    <p>Sign in with authorized administrator credentials to manage Capacity Connect.</p>
+    <form id="adminLoginForm" novalidate>
+      <label>Admin Email / Username<input id="adminUsername" required placeholder="admin@capacityconnect.com" autocomplete="username"></label>
+      <label>Password<div class="password-wrap"><input id="adminPassword" type="password" required placeholder="Enter password" autocomplete="current-password"><button type="button" id="toggleAdminPassword">Show</button></div></label>
+      <div class="admin-login-row"><button type="button" id="forgotAdminPassword" class="text-btn">Forgot Password?</button><span>🔐 Role-based access</span></div>
+      <button class="primary-btn admin-login-submit" type="submit">Login to Admin Dashboard →</button>
+      <small class="demo-note">Demo access: <b>admin@capacityconnect.com</b> / <b>Admin@123</b></small>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<section class="admin-dashboard" id="adminDashboard" hidden>
+  <div class="dash-top">
+    <div class="dash-actions"><button class="back-home" id="adminBackHome">← Back to Home</button><button class="switch-user" id="adminLogout">Logout</button></div>
+    <div class="dash-user"><span class="avatar">A</span><div><b>Administrator</b><small>Admin</small></div></div>
+  </div>
+  <div class="dash-welcome admin-welcome">
+    <div><span class="eyebrow">ADMIN CONTROL CENTER</span><h1>Welcome, Admin 👋</h1><p>Manage users, learning operations, assessments, certifications and platform performance.</p></div>
+    <div class="admin-badge">🛡️ Secure Admin Workspace</div>
+  </div>
+
+  <div class="stat-grid admin-stats">
+    <div class="stat-card"><span>👨‍🎓</span><b>248</b><small>Total Trainees</small></div>
+    <div class="stat-card"><span>👨‍🏫</span><b>32</b><small>Total Trainers</small></div>
+    <div class="stat-card"><span>📚</span><b>18</b><small>Total Courses</small></div>
+    <div class="stat-card"><span>🧑‍💻</span><b>1,286</b><small>Total Enrollments</small></div>
+    <div class="stat-card"><span>🏆</span><b>186</b><small>Total Certifications</small></div>
+  </div>
+
+  <div class="admin-grid">
+    <section class="dash-panel admin-wide"><div class="panel-head"><div><span class="star-label">USER MANAGEMENT</span><h2>👥 Trainee & Trainer Registrations</h2><p class="muted">Review registrations, roles and account status.</p></div><button class="primary-btn">Review Requests</button></div>
+      <div class="admin-table"><div class="table-head"><b>User</b><b>Role</b><b>Status</b><b>Action</b></div>
+        <div class="table-row"><span><strong>Rahul Kumar</strong><small>rahul@example.com</small></span><span>Trainee</span><em class="status pending">Pending</em><button>Approve</button></div>
+        <div class="table-row"><span><strong>Priya Sharma</strong><small>priya@example.com</small></span><span>Trainer</span><em class="status approved">Approved</em><button>Manage</button></div>
+        <div class="table-row"><span><strong>Arjun Rao</strong><small>arjun@example.com</small></span><span>Trainee</span><em class="status approved">Approved</em><button>Manage</button></div>
+      </div>
+    </section>
+
+    <section class="dash-panel"><div class="panel-head"><h2>📊 Training Monitoring</h2><span class="score">Live</span></div>
+      <div class="metric"><span>Course Completion Rate</span><b>78%</b><i><u style="width:78%"></u></i></div>
+      <div class="metric"><span>Assessment Participation</span><b>84%</b><i><u style="width:84%"></u></i></div>
+      <div class="metric"><span>Overall Performance</span><b>82%</b><i><u style="width:82%"></u></i></div>
+      <div class="metric"><span>Certification Rate</span><b>63%</b><i><u style="width:63%"></u></i></div>
+    </section>
+
+    <section class="dash-panel"><div class="panel-head"><h2>📚 Course Management</h2><button>Manage Courses</button></div>
+      <div class="admin-list"><p><span>🟡 Trainer-created courses awaiting review</span><b>4</b></p><p><span>🟢 Published courses</span><b>18</b></p><p><span>📂 Course categories</span><b>7</b></p><p><span>👥 Active enrollments</span><b>1,286</b></p></div>
+    </section>
+
+    <section class="dash-panel"><div class="panel-head"><h2>📖 Content Management</h2><button>Review Content</button></div>
+      <div class="admin-list"><p><span>🎥 Recorded lectures</span><b>126</b></p><p><span>📑 Presentations</span><b>84</b></p><p><span>📄 Study materials</span><b>216</b></p><p><span>⏳ Pending approvals</span><b>9</b></p></div>
+    </section>
+
+    <section class="dash-panel"><div class="panel-head"><h2>📝 Assessment Management</h2><button>View Assessments</button></div>
+      <div class="admin-list"><p><span>Active assessments</span><b>14</b></p><p><span>Trainer-created questionnaires</span><b>42</b></p><p><span>Upcoming deadlines</span><b>6</b></p><p><span>Assessment participation</span><b>84%</b></p></div>
+    </section>
+
+    <section class="dash-panel"><div class="panel-head"><h2>🏆 Certification Management</h2><button>Manage Certificates</button></div>
+      <div class="certificate-summary"><div><b>186</b><span>Issued</span></div><div><b>24</b><span>Eligible</span></div><div><b>12</b><span>Pending</span></div></div>
+      <p class="muted">Track completed courses and certificate eligibility.</p>
+    </section>
+
+    <section class="dash-panel"><div class="panel-head"><h2>📣 Announcements & Updates</h2><button>Publish</button></div>
+      <div class="announcement"><span>📚</span><div><b>New Full Stack course published</b><small>Visible to all trainees • Today</small></div></div>
+      <div class="announcement"><span>📝</span><div><b>Assessment deadline reminder</b><small>Java OOP • Tomorrow</small></div></div>
+      <div class="announcement"><span>🏆</span><div><b>Certification milestone achieved</b><small>186 certificates issued</small></div></div>
+    </section>
+
+    <section class="dash-panel"><div class="panel-head"><h2>📈 Reports & Analytics</h2><button>View Full Report</button></div>
+      <div class="analytics-cards"><div><b>82%</b><span>Avg Assessment Score</span></div><div><b>78%</b><span>Completion Rate</span></div><div><b>1,286</b><span>Enrollments</span></div><div><b>218</b><span>Active Learners</span></div></div>
+      <div class="mini-bars"><i style="height:45%"></i><i style="height:65%"></i><i style="height:55%"></i><i style="height:78%"></i><i style="height:88%"></i><i style="height:72%"></i><i style="height:94%"></i></div>
+    </section>
+  </div>
+  <div class="admin-role-flow"><b>Admin</b><span>Manage & Monitor Platform</span><i>→</i><b>Trainer</b><span>Create & Conduct Training</span><i>→</i><b>Trainee</b><span>Learn • Assess • Complete</span></div>
+</section>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
